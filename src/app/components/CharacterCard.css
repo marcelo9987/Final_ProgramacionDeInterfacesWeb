@@ -1,0 +1,10 @@
+.Tarjeta
+{
+width: 20rem;
+height: 24rem;
+background: crimson;
+color:orange;
+    gap: 2rem;
+
+/*justify-content: ;*/
+}
