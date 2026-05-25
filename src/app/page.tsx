@@ -1,6 +1,6 @@
 "use client";
 import {useEffect, useState} from "react";
-// import "./page.css";
+import "./page.css";
 import {Character, DatosQuery, ResultadosQuery} from "@/types/Character";
 import {CharacterCard} from "@/app/components/CharacterCard";
 import {obtenerPersonajes} from "@/lib/api/character";
@@ -117,7 +117,7 @@ const Home = () =>
 
         <div>
             <div>
-                <h1>Rick y Morty del mundo</h1>
+                <h1>Rick y Morty</h1>
             </div>
 
 

@@ -1,10 +1,16 @@
-.Tarjeta
-{
-width: 20rem;
-height: 24rem;
-background: crimson;
-color:orange;
-    gap: 2rem;
+.Tarjeta {
+    width: 22rem;
+    height: 24rem;
+    background: crimson;
+    color: orange;
+    gap: 1rem;
 
-/*justify-content: ;*/
+    align-content: center;
+}
+.contenidos
+{
+    display: flex;
+    flex-flow: wrap column;
+    align-content: center;
+
 }

@@ -10,8 +10,8 @@ export const CharacterCard = (entrada: Props) =>
 
     return (
         <div className={"Tarjeta"}>
-            <Link href={`/character/${entrada.character.id}`} className={"Enlace"}>
-                <div>
+            <Link href={`/character/${entrada.character.id}`}>
+                <div className={"contenidos"}>
                     {entrada.character.image &&
                         <img src={entrada.character.image} alt={"Imagen del personaje: " + entrada.character.name}/>}
                     <br/>

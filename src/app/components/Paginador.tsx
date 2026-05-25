@@ -1,3 +1,4 @@
+import "./Paginador.css"
 const Paginador = ({haySiguiente,hayPrevio,page, count,setPage}: {
     haySiguiente: boolean,
     hayPrevio: boolean,
@@ -32,8 +33,8 @@ const Paginador = ({haySiguiente,hayPrevio,page, count,setPage}: {
     }
 
     return(
-        <div className="PaginadorContainer">
-            {hayPrevio && <div className="arrowContainer" onClick={()=>{
+        <div className="Contenido">
+            {hayPrevio && <div onClick={()=>{
                 setPage(page-1);
             }}><p>{"<"}</p></div>}
             <button onClick={setPag1}>
@@ -59,7 +60,7 @@ const Paginador = ({haySiguiente,hayPrevio,page, count,setPage}: {
                 <h2>{Math.floor(count/20)+1}</h2>
             </button>
 
-            {haySiguiente && <div className="arrowContainer" onClick={()=>{
+            {haySiguiente && <div onClick={()=>{
                 setPage(page+1);
             }}><p>{">"}</p></div>}
         </div>

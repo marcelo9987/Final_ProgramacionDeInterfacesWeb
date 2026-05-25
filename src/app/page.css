@@ -1,16 +1,16 @@
+.main{
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: center;
+
+}
+
 .tarjetas{
     display: flex;
     justify-content: normal;
-    flex-direction: row;
-    padding: 50pt;
+    flex-direction: column;
+
+    padding: 2em;
     border-radius: 8pt;
-    gap:2rem
-}
-
-.main{
-    display:flex;
-    flex-flow: wrap row;
-    align-content: space-between;
-    justify-content: center;
-
+    gap:1rem
 }
