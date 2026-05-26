@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Marcelo Fort Muñoz
+
 "use client";
 import {useEffect, useState} from "react";
 import "./page.css";
@@ -195,3 +198,4 @@ const Home = () =>
 };
 
 export default Home;
+

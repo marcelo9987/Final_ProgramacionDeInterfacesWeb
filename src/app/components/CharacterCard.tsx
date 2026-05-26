@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Marcelo Fort Muñoz
+
 'use client';
 
 import Link from "next/link";
@@ -27,3 +30,4 @@ export const CharacterCard = (entrada: Props) =>
         </div>
     );
 };
+

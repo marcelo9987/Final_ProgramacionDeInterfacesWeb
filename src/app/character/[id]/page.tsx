@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Marcelo Fort Muñoz
+
 'use client';
 import {useEffect, useState} from "react";
 import {Character} from "@/types/Character";
@@ -68,3 +71,4 @@ const paginaIndividual = () =>{
 
 }
 export  default  paginaIndividual;
+

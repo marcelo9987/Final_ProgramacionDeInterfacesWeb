@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Marcelo Fort Muñoz
+
 import "./Paginador.css"
 const Paginador = ({haySiguiente,hayPrevio,page, count,setPage}: {
     haySiguiente: boolean,
@@ -69,3 +72,4 @@ const Paginador = ({haySiguiente,hayPrevio,page, count,setPage}: {
 
 
 export default Paginador;
+
